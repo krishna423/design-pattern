@@ -156,6 +156,8 @@ public class CollectionQuickRecap {
 
 
 
+
+
         //For loop
         //Get
         System.out.println("Testing loop function");
