@@ -12,7 +12,7 @@ public class BinaryTreeUtility {
         queue.add(root);
 
         //Queue as a slow pointer
-        //for loop +2 as a fast pointer
+        //for loop i+2 as a fast pointer
 
         Node temp ;
         for(int i=1;i<arr.length;i=i+2){
