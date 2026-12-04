@@ -10,6 +10,9 @@ public class LCAInBST {
             return null;
         }
 
+        // if(n1==root.data || n2 == root.data)
+        // return root;
+
         if(root.data < n1 && root.data < n2 ){
             //System.out.print(root.data + " ");
             return LCA(root.right,n1,n2);
