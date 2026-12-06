@@ -6,7 +6,8 @@ import java.util.List;
 
 public class AllAnagramSubstrings {
 
-
+    // O(N)* klogK k= sbstring length
+    // o(N)*26 + space 0(26)
     public static void main(String[] args) {
         String s ="cbaebabacd";
         String p = "abc";
