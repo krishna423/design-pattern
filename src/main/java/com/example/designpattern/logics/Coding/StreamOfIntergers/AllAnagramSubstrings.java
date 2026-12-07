@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.Coding.ArrayStream;
+package com.example.designpattern.logics.Coding.StreamOfIntergers;
 
 import java.util.ArrayList;
 import java.util.Arrays;

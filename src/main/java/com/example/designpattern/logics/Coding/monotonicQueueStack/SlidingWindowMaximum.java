@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.Coding.ArrayStream;
+package com.example.designpattern.logics.Coding.monotonicQueueStack;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
@@ -8,7 +8,8 @@ public class SlidingWindowMaximum {
     //two for loop - O(N*k)
     //1 for loop + hashMap for window + MaxPriorityQueue - 0(N*logK)
     //1 for loop + Deque ==> monotonic Queue --> O(3N) --> 0(N)
-
+    // WHy index is required to stor rather than value
+    // Because we need to get the startIndex of the window as well
 
 
     public static int[] maxSlidingWindow(int[] arr, int k) {
