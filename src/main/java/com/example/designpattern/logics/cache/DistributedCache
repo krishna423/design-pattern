@@ -18,4 +18,4 @@
 
 
     // User consistent hash function rather than % modulus function
-    // for better rebalancing . Max balancing keys  : 1/No of shareds
+    // for better rebalancing . Max balancing keys  : 1/No of shards
