@@ -1,0 +1,17 @@
+
+    //Distributed cache---> distribute traffic to each shared-- shared maintain cache Locally not globally
+
+    // Scaling LRU to 1Billion users
+    // divide incoming traffic to multiple shards
+    // Each shared create Local LRU cache
+
+    //add 10 shards --> each shared should support 10M users but
+    //if 1 Shared max capacity- 1M users
+    //eviction will happen for 9M users
+
+    //cases
+    //Shared 5 -- hot partition--> high eviction - 100% used (full cache)
+    //Shared 10-- dormant users --> no eviction --very few keys needs to stored in cache, 80% empty cache
+
+    //Hot shard/partition--> Resharding, add nodes, rebalance incoming traffic
+    //Hot Key : actress : use L1 cache on pod level
