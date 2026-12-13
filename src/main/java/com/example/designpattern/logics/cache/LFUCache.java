@@ -2,6 +2,7 @@ package com.example.designpattern.logics.cache;
 import java.util.*;
 
 public class LFUCache {
+    //MFU also same-- remove only max frequency Element rather than min frequency element
 
     // HashMap(key, Node)
     // HashMap(frequency, IndividualLRUCache)
