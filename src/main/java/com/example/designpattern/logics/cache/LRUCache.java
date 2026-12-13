@@ -1,10 +1,11 @@
-package com.example.designpattern.logics.Coding.StackQueue;
+package com.example.designpattern.logics.cache;
 
 import java.util.HashMap;
 import java.util.Map;
 
 public class LRUCache {
 
+    // HashMap(key,Node) + doubly Linklist(Node order)
     Node head = new Node(0, 0);
     Node tail = new Node(0, 0);
 
@@ -22,8 +23,10 @@ public class LRUCache {
             Node node = map.get(key);
             remove(node);
             insert(node);
+            System.out.println("Get " + key + " " + node.value);
             return node.value;
         } else {
+            System.out.println("Get " + key + " Not existed");
             return -1;
         }
     }
