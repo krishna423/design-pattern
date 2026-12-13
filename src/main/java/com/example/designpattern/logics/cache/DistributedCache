@@ -15,3 +15,7 @@
 
     //Hot shard/partition--> Resharding, add nodes, rebalance incoming traffic
     //Hot Key : actress : use L1 cache on pod level
+
+
+    // User consistent hash function rather than % modulus function
+    // for better rebalancing . Max balancing keys  : 1/No of shareds
