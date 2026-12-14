@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.Coding.StreamOfIntergers;
+package com.example.designpattern.logics.Coding.ArrayStreams;
 
 
 import java.util.Comparator;
