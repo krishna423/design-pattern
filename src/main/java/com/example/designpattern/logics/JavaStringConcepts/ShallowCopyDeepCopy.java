@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.String;
+package com.example.designpattern.logics.JavaStringConcepts;
 
 public class ShallowCopyDeepCopy {
 

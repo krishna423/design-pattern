@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.String;
+package com.example.designpattern.logics.JavaStringConcepts;
 
 import java.util.ArrayList;
 import java.util.List;
