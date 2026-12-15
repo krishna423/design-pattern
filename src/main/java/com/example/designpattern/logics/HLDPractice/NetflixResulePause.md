@@ -28,6 +28,7 @@
 6. High-level architecture 
 - Post API working 
   - App/TV/Mobile → playbackAPI → Kafka → Processor → update in Cassandra
+- GET API working  
   - App/TV/Mobile → ResumeAPI → RedisCache → Cassandra fallback
 
 7. Design models
