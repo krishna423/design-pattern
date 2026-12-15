@@ -16,7 +16,7 @@ All the replicas are in near real time synced and can we used at a time or promo
 //Think only when network failure happens in node intercommunication
 //Think one node iss not able to connect others for 5 mins
 
-//1. If write on single replica and return acknowledgement --> writing at a one place and reading also, makes system available
+//1. If write on single replica and return acknowledgement → writing at a one place and reading also, makes system available
 but consistency sacrifices. Failed node return stale data
 
 //2. If write all on all nodes and then return acknowledgement---> writing in 3 places for a single request. Reading from 3 places
@@ -30,5 +30,5 @@ make system slightly not available for some requests in case of partition connec
 
 
 CAP theorem only applies, if we have distributed system.
-Network partition ==> network communication disrupt between replicas although node is receiving traffic from application
-(App-->DB , working fine), (Replica-->Replica, communication failure)
+Network partition ⇒ network communication disrupt between replicas although node is receiving traffic from application
+(App→DB , working fine), (Replica→Replica, communication failure)
