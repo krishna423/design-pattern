@@ -1,4 +1,4 @@
-package com.example.generics.basicExampleWithGenerics.basicExampleWithOutGenerics;
+package com.example.designpattern.logics.JavaConcepts.generics.basicExampleWithGenerics.basicExampleWithOutGenerics;
 
 public class Glass {
     private Liquid liquid;

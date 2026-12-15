@@ -1,4 +1,4 @@
-package com.example.generics.basicExampleWithOutGenerics;
+package com.example.designpattern.logics.JavaConcepts.generics.basicExampleWithOutGenerics;
 
 public class Glass<T> {
     private T liquid;
