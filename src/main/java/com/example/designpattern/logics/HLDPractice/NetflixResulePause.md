@@ -25,12 +25,12 @@
  - high write TPS + Eventual consistency is acceptable
  - cassandra
 
-5. High-level architecture 
+6. High-level architecture 
 - Post API working 
   - App/TV/Mobile → playbackAPI → Kafka → Processor → update in Cassandra
   - App/TV/Mobile → ResumeAPI → RedisCache → Cassandra fallback
 
-6. Design models
+7. Design models
  - Playback payload
    - userId
    - contentId
@@ -50,7 +50,7 @@
    - push in queue based on userId, contentId
    
 
-7. Processor
+8. Processor
  - validate dedupe
  - write to Cassandra
  - Update Redis if final event
