@@ -1,7 +1,5 @@
 package com.example.designpattern.codeSimplified.factoryDesignPattern;
 
-import org.springframework.beans.factory.annotation.Autowired;
-
 public class FactoryPatternMain {
 
 

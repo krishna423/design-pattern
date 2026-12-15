@@ -1,7 +1,6 @@
 package com.example.designpattern;
 
-import com.example.designpattern.LLDPractice.AOP.TestAOPDriver;
-import com.example.designpattern.LLDPractice.AOP.TestServiceImpl;
+import com.example.designpattern.logics.Spring.AOP.TestServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
