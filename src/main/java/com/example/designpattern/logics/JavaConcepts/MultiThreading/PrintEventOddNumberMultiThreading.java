@@ -1,4 +1,4 @@
-package com.example.designpattern.logics.Coding.MultiThreading;
+package com.example.designpattern.logics.JavaConcepts.MultiThreading;
 
 public class PrintEventOddNumberMultiThreading {
 
